@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Actinic Light — Chandra Prakash S, Advertising Photographer, Chennai</title>
+  <meta name="description" content="Actinic Light Photography. Advertising, portrait, product and industrial photography by Chandra Prakash S, Chennai — over twenty years behind the camera." />
+  <meta property="og:title" content="Actinic Light — Chandra Prakash S" />
+  <meta property="og:description" content="Advertising, portrait, product and industrial photography. Chennai, India." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://joshuakevin612.github.io/actinic-light-v2/img/mari-01.jpg" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-size='22' text-anchor='middle' fill='%23e2a04a'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Host+Grotesk:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="img/prakash.webp" />
+  <link rel="stylesheet" href="css/style.css?v=15" />
+</head>
+<body class="is-loading">
+
+  <!-- ============ LOADER: light meter, settling on a correct exposure ============ -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__name">ACTINIC LIGHT</div>
+    <div class="loader__count"><span data-count>−4.0</span><i>EV</i></div>
+    <div class="loader__ruler"><div class="loader__ticks"></div><div class="loader__needle"></div></div>
+    <div class="loader__meta mono"><span>METERING</span><span>F/8 · 1/125 · ISO 100</span></div>
+  </div>
+
+  <!-- ============ FIXED CHROME: four corners ============ -->
+  <header class="chrome">
+    <a href="#top" class="chrome__brand">
+      <span class="mono">ACTINIC LIGHT®</span>
+      <span class="serif-sm">Chandra Prakash S</span>
+    </a>
+    <nav class="chrome__nav mono" aria-label="Primary">
+      <a href="#work" data-hover>WORK<sup data-count-total></sup></a>
+      <a href="#archive" data-hover>ARCHIVE</a>
+      <a href="#about" data-hover>STUDIO</a>
+      <a href="#contact" data-hover>CONTACT</a>
+    </nav>
+    <div class="chrome__bl mono"><span>CHENNAI, IN</span><span data-clock></span></div>
+    <div class="chrome__br mono"><span data-section-label>00 / INTRO</span></div>
+  </header>
+
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__label mono"></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main id="top">
+
+    <!-- ============ HERO: key light ============ -->
+    <section class="hero" data-label="00 / INTRO">
+      <div class="hero__stage">
+        <img class="hero__img hero__img--dark" alt="" src="img/prakash.webp" />
+        <img class="hero__img hero__img--lit" alt="Chandra Prakash S, the photographer behind Actinic Light" src="img/prakash.webp" />
+      </div>
+      <h1 class="hero__title" aria-label="Actinic Light">
+        <span class="line"><span>ACTINIC</span></span>
+        <span class="line line--r"><span><em>Light</em></span></span>
+      </h1>
+      <div class="hero__meta hero__meta--l mono">
+        <span>ADVERTISING</span><span>PORTRAIT</span><span>PRODUCT</span>
+      </div>
+      <div class="hero__meta hero__meta--r mono">
+        <span>A storyteller.</span><span>The tool is the camera.</span>
+      </div>
+      <div class="hero__hint mono"><span data-hint>MOVE TO LIGHT</span></div>
+    </section>
+
+    <!-- ============ STATEMENT ============ -->
+    <section class="statement" data-label="01 / STUDIO">
+      <p class="statement__text serif" data-words>
+        Products, fashion, food, interiors and people, photographed for brands for more than twenty years, from the first idea to the finished campaign.
+      </p>
+    </section>
+
+    <!-- ============ SELECTED WORK: one per screen ============ -->
+    <section class="work" id="work" data-label="02 / SELECTED WORK">
+      <div class="work__pin">
+        <div class="work__bg"></div>
+        <div class="work__frame"><div class="work__imgs"></div></div>
+        <div class="work__titles"></div>
+        <div class="work__meta work__meta--tl mono"><span data-w="cat"></span><span data-w="client"></span></div>
+        <div class="work__meta work__meta--tr mono"><span data-w="role"></span></div>
+        <div class="work__meta work__meta--bl mono"><span data-w="idx"></span><span data-w="n"></span></div>
+        <div class="work__ruler"><div class="work__ticks"></div><div class="work__needle"></div></div>
+      </div>
+    </section>
+
+    <!-- ============ INDEX LIST ============ -->
+    <section class="index" data-label="03 / INDEX">
+      <div class="index__head mono"><span>PROJECT</span><span>CLIENT</span><span>FIELD</span></div>
+      <ul class="index__list"></ul>
+      <div class="index__peek" aria-hidden="true"><img alt="" /></div>
+    </section>
+
+    <!-- ============ ARCHIVE: draggable wall ============ -->
+    <section class="archive" id="archive" data-label="04 / ARCHIVE">
+      <div class="archive__bar mono">
+        <div class="archive__filters" role="tablist"></div>
+        <div class="archive__hint" data-archive-hint>DRAG · HOVER TO LIGHT</div>
+      </div>
+      <div class="archive__viewport" data-cursor="DRAG">
+        <div class="archive__wall"></div>
+      </div>
+    </section>
+
+    <!-- ============ CLIENTS ============ -->
+    <section class="clients" data-label="05 / CLIENTS">
+      <div class="clients__head mono"><span>SELECTED CLIENTS</span><span data-client-count></span></div>
+      <ol class="clients__list"></ol>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about" data-label="06 / STUDIO">
+      <figure class="about__img">
+        <img alt="Portrait of Chandra Prakash S" src="img/prakash.webp" loading="lazy" />
+        <figcaption class="mono">CHANDRA PRAKASH S</figcaption>
+      </figure>
+      <div class="about__copy">
+        <p class="mono about__k">THE PHOTOGRAPHER</p>
+        <h2 class="serif about__h">Chandra Prakash S</h2>
+        <p class="about__p">A professional photographer, a storyteller, and his tool is the camera. For over twenty years Actinic Light Photography has turned brands and businesses into visual concepts: advertising campaigns, product and industrial work, fashion, food and portraits of the people who shape Tamil cinema and industry.</p>
+        <dl class="about__dl mono">
+          <div><dt>STUDIO</dt><dd>Anna Nagar West, Chennai</dd></div>
+          <div><dt>FIELDS</dt><dd>Advertising · Portrait · Product · Fashion · Industrial · Food</dd></div>
+          <div><dt>EXPERIENCE</dt><dd>20+ years</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" data-label="07 / CONTACT">
+      <p class="mono contact__k">CONTACT</p>
+      <a class="contact__cta serif" href="mailto:prakash.actiniclight@gmail.com" data-cursor="WRITE">
+        <span class="line"><span>Commission</span></span>
+        <span class="line line--r"><span><em>a shoot.</em></span></span>
+      </a>
+      <div class="contact__grid mono">
+        <div><span>EMAIL</span><a href="mailto:prakash.actiniclight@gmail.com" data-hover>prakash.actiniclight@gmail.com</a></div>
+        <div><span>PHONE</span><a href="tel:+919884412346" data-hover>+91 98844 12346</a></div>
+        <div><span>BEHANCE</span><a href="https://www.behance.net/actiniclight" target="_blank" rel="noopener" data-hover>/actiniclight ↗</a></div>
+        <div><span>STUDIO</span><p>R-7/1, N Main Rd, Kailash Colony, Sector A, Anna Nagar West Extension, Chennai 600101</p></div>
+      </div>
+      <footer class="foot mono"><span>© <span data-year></span> ACTINIC LIGHT PHOTOGRAPHY</span><span>ALL PHOTOGRAPHS © CHANDRA PRAKASH S</span></footer>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/guards.js?v=9"></script>
+  <script src="js/data.js?v=12"></script>
+  <script src="js/main.js?v=18"></script>
+</body>
+</html>
